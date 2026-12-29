@@ -1,10 +1,16 @@
 # atlas-115-vibeplugin
 
-Two VST3 plugins whose DSP and GUI are literally written by Claude (AI) at runtime
+**Patch mutator** · Morph distortion, filters and feedback delay.
+
+![Atlas 115 Patch mutator CLAP editor with Fold, Delay, Feedback and Color controls](docs/screenshot.png)
+
+[More in Saturation and distortion](https://github.com/offlineartisan/gedk-atlas#saturation-and-distortion) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [k1ln/VibePlugin](https://github.com/k1ln/VibePlugin) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Two VST3 plugins whose DSP and GUI are literally written by Claude (AI) at runtime
 
 ## Download (Linux & macOS CLAP)
 
