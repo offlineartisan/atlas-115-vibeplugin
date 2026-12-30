@@ -1,6 +1,6 @@
 [package]
 name = "atlas-115-vibeplugin"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Two VST3 plugins whose DSP and GUI are literally written by Claude (AI) at runtime"
